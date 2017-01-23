@@ -3,5 +3,5 @@ Features
 * Customers
 * Products
 * Sales
-* * Orders
-* * Invoices
+  * Orders
+  * Invoices
