@@ -1,4 +1,5 @@
 Welcome to the OnlineInventory wiki!
+With this App you can manage your business accounting. From both your smartphone and your PC
 Features
 * Customers
 * Products
