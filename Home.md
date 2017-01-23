@@ -8,9 +8,9 @@ With this App you can manage your business accounting. From both your smartphone
   * Invoices
 
 ## In process...
-Suppliers
-Purchases
-Send email
-Generate PDF from order or invoice
+* Suppliers
+* Purchases
+* Send email
+* Generate PDF from order or invoice
 
 
